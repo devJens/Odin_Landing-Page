@@ -146,13 +146,16 @@ section {
     margin: 0 auto;
 }
 
+#quote-section {
+    margin: 0;
+}
 
 .cta-container {
     width: 80vw;
     background-color: rgb(78, 78, 78);
     margin: 0 auto;
     border-radius: 5px;
-    height: 100px;
+    padding: 40px;
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -178,4 +181,14 @@ section {
     background-color: rgb(244, 244, 244);
     color:rgb(78, 78, 78);
     border: 2px solid rgb(78, 78, 78);
+}
+
+footer {
+    background-color: rgb(78, 78, 78);
+    color: rgb(244, 244, 244);
+    font-size: 0.75rem;
+    padding: 25px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
