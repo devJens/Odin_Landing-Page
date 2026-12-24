@@ -127,3 +127,21 @@ section {
     text-align: center;
     padding: 0.5rem;
 }
+
+.quote {
+    font-family: serif;
+    font-size: 2rem;
+    font-weight: 200;
+    width: 70%;
+    display: block;
+    margin: 0 auto 1.5rem;
+}
+
+.author {
+    color: rgb(78, 78, 78);
+    font-weight: 700;
+    text-align: right;
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+}
